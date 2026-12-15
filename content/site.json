@@ -1,0 +1,21 @@
+{
+  "title": "릭의 머니 노트",
+  "tagline": "직장인의 연말정산·절약·통장 관리, 직접 계산해 본 기록",
+  "description": "연말정산 세액공제부터 월세·청약 공제, 생활 절약, 통장·카드 관리, ETF 적립식 투자까지. 직장인이 매년 다시 확인해야 하는 돈의 숫자를 공식 자료 기준으로 정리합니다.",
+  "author": "릭",
+  "github": "gunship93",
+  "email": "gunship0903@gmail.com",
+  "base_url": "https://rick-money-note.pages.dev",
+  "base_url_note": "money-note.pages.dev는 다른 계정이 선점(301 → money.geulun.com)해 쓸 수 없어 rick-money-note로 잡았다. Cloudflare Pages 프로젝트 이름을 rick-money-note로 만들면 이 주소가 된다. 다른 이름이면 이 값만 고치고 다시 빌드한다.",
+  "lang": "ko",
+  "adsense_client": "",
+  "logo": "assets/images/logo.png",
+  "google_site_verification": "",
+  "naver_site_verification": "",
+  "category_slugs": {
+    "연말정산·세금": "tax",
+    "생활절약": "save",
+    "통장·카드": "account",
+    "ETF·재테크": "invest"
+  }
+}
