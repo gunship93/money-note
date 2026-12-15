@@ -24,7 +24,7 @@
 <div class="table-wrap"><table><thead><tr><th>공제 대상 납입액</th><th>총급여 5,500만 원 이하</th><th>총급여 5,500만 원 초과</th></tr></thead><tbody><tr><td>300만 원</td><td>49만 5천 원</td><td>39만 6천 원</td></tr><tr><td>600만 원</td><td>99만 원</td><td>79만 2천 원</td></tr><tr><td>900만 원</td><td>148만 5천 원</td><td>118만 8천 원</td></tr></tbody></table></div>
 <p>내 총급여는 5,200만 원이라 16.5% 구간이다. 지금까지 600만 원을 넣었으니 공제는 99만 원. 남은 300만 원을 채우면 148만 5천 원이 된다. 12월 20일에 IRP로 300만 원을 옮겼다. 31일에 하면 은행 마감에 걸릴 수 있어서 열흘을 남겨 두는 편이다.</p>
 <figure class="post-figure">
-  <img src="/assets/images/pension-savings-irp-limit.webp" alt="연금저축 600만 원과 IRP 300만 원을 합쳐 900만 원까지 세액공제 되는 구조를 동전 더미와 막대 그래프로 그린 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <img src="https://rick-money-note.pages.dev/assets/images/pension-savings-irp-limit.webp" alt="연금저축 600만 원과 IRP 300만 원을 합쳐 900만 원까지 세액공제 되는 구조를 동전 더미와 막대 그래프로 그린 일러스트" width="1600" height="900" loading="lazy" decoding="async">
   <figcaption>연금저축 600만 원, 여기에 IRP를 더해 900만 원. 한 계좌만 쓰면 900만 원을 넣어도 600만 원까지만 인정된다.</figcaption>
 </figure>
 <p>여기서 사람들이 자주 걸리는 지점이 몇 개 있다.</p>
@@ -42,7 +42,7 @@
 <div class="table-wrap"><table><thead><tr><th>기부액</th><th>세액공제</th><th>답례품(30% 이내)</th></tr></thead><tbody><tr><td>10만 원</td><td>10만 원</td><td>3만 원</td></tr><tr><td>20만 원</td><td>14만 4천 원</td><td>6만 원</td></tr><tr><td>100만 원</td><td>27만 6천 원</td><td>30만 원</td></tr></tbody></table></div>
 <p>10만 원을 넣으면 10만 원이 그대로 세금에서 빠지고, 3만 원어치 특산품이 집으로 온다. 기부금 10만 원을 돌려받는 셈이라 실질 부담이 없다. 그래서 연말에 한 번은 10만 원만 넣어 보라는 말을 자주 한다.</p>
 <figure class="post-figure">
-  <img src="/assets/images/hometown-donation-rent-credit.webp" alt="고향사랑기부 답례품과 월세 세액공제를 집 모형, 선물 상자, 영수증으로 표현한 초록색 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <img src="https://rick-money-note.pages.dev/assets/images/hometown-donation-rent-credit.webp" alt="고향사랑기부 답례품과 월세 세액공제를 집 모형, 선물 상자, 영수증으로 표현한 초록색 일러스트" width="1600" height="900" loading="lazy" decoding="async">
   <figcaption>10만 원 기부에 세액공제 10만 원, 답례품 3만 원. 대신 주민등록지 지자체에는 기부할 수 없다.</figcaption>
 </figure>
 <p>주의할 점도 분명하다. <strong>주민등록 주소지의 광역·기초지자체에는 기부할 수 없다.</strong> 대전에 살면 대전광역시와 대전의 구에는 못 넣고 다른 시·도로 넣어야 한다. 법인은 기부 자체가 안 되고, 개인만 된다. 그리고 세액공제는 낼 세금이 있어야 의미가 있으니, 결정세액이 0인 해에는 10만 원이 돌아오지 않는다.</p>

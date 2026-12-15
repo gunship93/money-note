@@ -1029,6 +1029,9 @@ def render_feeds(site: dict, posts: list[dict]) -> None:
     entries = []
     for post in posts[:30]:
         link = site["base_url"] + post["url"]
+        # RSS 리더는 상대 경로를 해석하지 못하므로 본문 안 이미지·링크를 절대 주소로 바꿉니다.
+        body_abs = re.sub(r'(src|href)="/(?!/)',
+                          lambda m: f'{m.group(1)}="{site["base_url"]}/', post["body"])
         entries.append(f"""  <item>
     <title>{e(post['title'])}</title>
     <link>{e(link)}</link>
@@ -1036,7 +1039,7 @@ def render_feeds(site: dict, posts: list[dict]) -> None:
     <pubDate>{rfc822(post['date'])}</pubDate>
     <category>{e(post['category'])}</category>
     <description>{e(post['excerpt'])}</description>
-    <content:encoded><![CDATA[{post['body']}]]></content:encoded>
+    <content:encoded><![CDATA[{body_abs}]]></content:encoded>
   </item>""")
     rss = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
