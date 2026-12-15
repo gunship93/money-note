@@ -10,4 +10,4 @@ Allow: /
 User-agent: Daum
 Allow: /
 
-Sitemap: https://rick-money-note.pages.dev/sitemap.xml
+Sitemap: https://money-note-43k.pages.dev/sitemap.xml
