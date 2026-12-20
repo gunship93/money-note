@@ -6,7 +6,47 @@
   <description>연말정산 세액공제부터 월세·청약 공제, 생활 절약, 통장·카드 관리, ETF 적립식 투자까지. 직장인이 매년 다시 확인해야 하는 돈의 숫자를 공식 자료 기준으로 정리합니다.</description>
   <language>ko</language>
   <atom:link href="https://money-note-43k.pages.dev/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0900</lastBuildDate>
+  <item>
+    <title>2027년 연말정산 달라지는 점, 월세 1,400만원·대중교통 40% 폐지·부양가족 300만원</title>
+    <link>https://money-note-43k.pages.dev/posts/2027-yearend-tax-changes-rent-transit/</link>
+    <guid isPermaLink="true">https://money-note-43k.pages.dev/posts/2027-yearend-tax-changes-rent-transit/</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0900</pubDate>
+    <category>연말정산·세금</category>
+    <description>점심에 옆자리 후배가 2027년 연말정산 달라지는 점을 물어서 개정안을 펼쳐 봤습니다. 12월 2일 국회를 통과한 세법 개정은 2027년에 번 돈과 낸 돈부터 적용됩니다. 월세 세액공제 한도는 연 1,400만원, 부양가족 기본공제 소득요건은 300만원으로 오르고, 대중교통 40% 공제는 사라집니다. 이번 1월 정산은 지금 규칙 그대로입니다.</description>
+    <content:encoded><![CDATA[<p class="lead-para">점심에 옆자리 후배가 물었다. &quot;형, 2027년 연말정산 달라지는 점 뭐예요? 회사 안내문은 작년이랑 똑같던데.&quot; 반은 맞다. <strong>12월 2일 국회를 통과한 세법 개정</strong>은 대부분 2027년에 번 돈과 낸 월세, 쓴 카드부터 적용된다. 내년 1~2월의 <strong>2026년 귀속 연말정산은 지금 규칙 그대로</strong>다. 달라지는 것과 지금 챙길 것을 나눠 적는다.</p>
+<h2 id="2027년-연말정산-달라지는-점-올해-쓴-돈에는-아직-적용-안-된다">2027년 연말정산 달라지는 점, 올해 쓴 돈에는 아직 적용 안 된다</h2>
+<p>연말정산은 정산하는 달이 아니라 <strong>돈을 벌고 쓴 해(과세기간)</strong> 기준이다. 개정안 부칙도 시행 전 월세·카드 사용액과 기본공제를 종전 규정으로 묶었다.</p>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>이번 정산(2026년 귀속)</th><th>2027년 귀속(2028년 초)</th></tr></thead><tbody><tr><td>월세 세액공제</td><td>연 1,000만원</td><td><strong>연 1,400만원</strong>, 청년 17%</td></tr><tr><td>부양가족 기본공제</td><td>소득금액 100만·총급여 500만원</td><td><strong>300만·750만원</strong></td></tr><tr><td>대중교통 소득공제</td><td>별도 40%</td><td>폐지, 신용 15%·체크 30%</td></tr></tbody></table></div>
+<p>개정안은 15일 국무회의에서 공포안이 의결됐다. 공포 뒤 대부분 2027년 1월 1일 시행이고, 청년 월세 특례의 나이 등 시행령 세부는 남아 있다.</p>
+<h2 id="월세-세액공제-1-400만원-월세-120만원이면-68만원-더-돌려받는다">월세 세액공제 1,400만원, 월세 120만원이면 68만원 더 돌려받는다</h2>
+<p>공제 대상 월세 한도가 <strong>연 1,000만원에서 1,400만원</strong>으로 오른다. 정부안 1,200만원에서 국회가 200만원 더 올렸다. 세대주·배우자 합산도 1,400만원이고 <strong>2027년 1월 1일 이후 지급분</strong>부터라, 12월분을 1월에 내면 2027년 지급분으로 잡힌다.</p>
+<p>공제율은 총급여 5,500만원 이하 17%, 5,500만~8,000만원 15% 그대로다. <strong>만 15~34세 청년</strong>은 소득과 관계없이 17%를 받는다. 2027~2029년 지급분에만 붙는 한시 조항이다.</p>
+<div class="table-wrap"><table><thead><tr><th>월세</th><th>연 지급액</th><th>2026년 지급분(17%)</th><th>2027년 지급분</th><th>차이</th></tr></thead><tbody><tr><td>120만원</td><td>1,440만원</td><td>170만원</td><td>238만원</td><td><strong>+68만원</strong></td></tr></tbody></table></div>
+<figure class="post-figure">
+  <img src="https://money-note-43k.pages.dev/assets/images/rent-tax-credit-1400-apartment-envelopes.webp" alt="크림색 배경 위에 종이로 오려 붙인 작은 아파트와 주황색 리본으로 묶은 월세 봉투 더미, 높이가 다른 주황색·초록색 동전 기둥을 가로로 놓은 편집 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>한도가 올라도 월세가 연 1,000만원 이하면 공제액은 그대로다.</figcaption>
+</figure>
+<p>1,400만원을 다 채우려면 월세가 월 116만 7,000원은 넘어야 한다. 대상은 총급여 8,000만원·종합소득 7,000만원 이하 무주택 세대주, 전용 85㎡ 이하 또는 기준시가 4억원 이하 주택이다.</p>
+<h2 id="대중교통-40-공제-폐지-신용카드로-지하철-타던-사람이-손해다">대중교통 40% 공제 폐지, 신용카드로 지하철 타던 사람이 손해다</h2>
+<p>2027년 사용분부터 <strong>대중교통 40% 별도 소득공제가 사라진다</strong>. 버스·지하철 요금도 신용카드 15%, 체크카드·현금영수증 30%로 합산된다. 추가공제 한도는 총급여 7,000만원 이하 300만→200만원, 초과 200만→100만원이고, 대상도 전통시장·문화체육으로 바뀐다. 문화·체육 30% 공제의 소득 제한은 없어진다.</p>
+<p>연 교통비 120만원을 신용카드로 냈다면(25% 문턱은 넘겼다고 가정) 2026년 사용분은 40%인 <strong>48만원</strong>, 2027년 사용분은 15%인 <strong>18만원</strong> 소득공제다. 세금은 15% 구간에서 4만 5,000원(지방세 포함 4만 9,500원) 는다. 체크카드로 내면 36만원이 남아 세금 증가가 1만 8,000원으로 줄어든다.</p>
+<p>자녀 수에 따른 카드 기본한도 확대(총급여 7,000만원 이하 자녀 1명 350만원, 2명 이상 400만원)도 <strong>이번 정산부터</strong>다.</p>
+<h2 id="부양가족-기본공제-300만원-알바하는-배우자-자녀가-다시-들어온다">부양가족 기본공제 300만원, 알바하는 배우자·자녀가 다시 들어온다</h2>
+<p>기본공제 대상 배우자·부양가족의 소득요건이 <strong>소득금액 100만원에서 300만원</strong>으로, 근로소득만 있으면 <strong>총급여 500만원에서 750만원</strong>으로 오른다(소득세법 제50조). 1명당 150만원 공제액은 그대로고, 2027년 소득분부터다.</p>
+<p>배우자가 아르바이트로 연 600만원을 버는 집이라면 2026년 귀속에는 빠지지만, 2027년 귀속부터 150만원을 공제받는다. 15% 구간이면 세금이 22만 5,000원(지방세 포함 24만 7,500원) 줄어든다.</p>
+<figure class="post-figure">
+  <img src="https://money-note-43k.pages.dev/assets/images/family-basic-deduction-marriage-birth-credit.webp" alt="크림색 배경 위에 종이로 오려 붙인 세 사람 가족과 네모 칸이 그려진 신청서, 주황색 리본을 묶은 선물 상자, 주황색과 초록색 동전 더미를 가로로 놓은 편집 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>부양가족 소득요건이 넓어지고, 출산·입양 공제는 2027년부터 사라진다.</figcaption>
+</figure>
+<h2 id="출산-입양-공제는-사라지고-혼인세액공제는-올해가-마지막">출산·입양 공제는 사라지고 혼인세액공제는 올해가 마지막</h2>
+<p><strong>출산·입양 세액공제</strong>(첫째 30만원, 둘째 50만원, 셋째 이상 70만원)는 삭제된다. 2027년 1월 1일 이후 출생·입양분부터라, 2026년에 태어난 아이는 이번 정산에서 종전대로 받는다.</p>
+<p><strong>혼인세액공제</strong>는 2026년 12월 31일 이전 혼인신고한 거주자에게 1인당 50만원, 생애 한 번이다. 맞벌이 부부는 합쳐 100만원이다. 개정안에 연장은 없어 올해가 마지막이다. 결혼식이 아니라 혼인신고일 기준이고, 낼 세금이 있어야 효과가 있다.</p>
+<h2 id="12월-31일-전에-챙길-것-네-가지">12월 31일 전에 챙길 것 네 가지</h2>
+<ol><li><strong>혼인신고</strong> — 50만원이 걸린 올해 마지막 일정이다. 신고서와 혼인관계증명서를 챙겨 내년 2월 회사에 낸다.</li><li><strong>월세 12월분·연금저축·IRP</strong> — 올해 안에 지급·납입된 금액만 이번 정산에 들어간다(900만원 한도 계산은 앞선 글).</li><li><strong>회사 일정</strong> — 간소화 서비스는 2027년 1월 15일 개통, 회사 명단 등록은 1월 14일, 일괄제공 동의는 1월 19일까지다.</li><li><strong>급여명세서</strong> — 국민연금 보험료율이 2027년 1월분부터 10%로 오른다. 직장인 본인 몫은 4.75%에서 5%로, 기준소득월액 300만원이면 월 7,500원(연 9만원) 는다.</li></ol>
+<p>공포본과 시행령에서 세부가 바뀔 수 있다. 2026년 12월 20일 공개 자료 기준이며, 최종 판단은 국세상담센터(126)나 세무사에게 확인하시길.</p>
+<ul><li>국세청, 연말정산 혜택 안내 보도자료(2026.12.16.): <a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&amp;amp;mi=2201&amp;amp;nttSn=1356780">nts.go.kr</a></li><li>국회예산정책처, 2026년 개정세법 심의 결과(2026.12.18.): <a href="https://nabo.go.kr/ko/report/analysisView.do?idx=9610">nabo.go.kr</a></li><li>재정경제부, 2027년 달라지는 조세제도(2026.12.3.): <a href="https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?menuNo=4010100&amp;amp;searchBbsId1=MOSFBBS_000000000028&amp;amp;searchNttId1=MOSF_000000000080140">mofe.go.kr</a></li><li>정책브리핑, 올해 달라진 연말정산 혜택(2026.12.16.): <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978036">korea.kr</a></li><li>경기일보, 내년 국민연금 보험료율 10%로 인상(2026.12.13.): <a href="https://www.kyeonggi.com/article/20261213580435">kyeonggi.com</a></li></ul>]]></content:encoded>
+  </item>
   <item>
     <title>청년미래적금 3차 모집, 소득요건 폐지·우대형 15%로 기여금은 얼마나 늘어나나</title>
     <link>https://money-note-43k.pages.dev/posts/youth-future-savings-3rd-round-2027/</link>
