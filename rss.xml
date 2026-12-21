@@ -6,7 +6,42 @@
   <description>연말정산 세액공제부터 월세·청약 공제, 생활 절약, 통장·카드 관리, ETF 적립식 투자까지. 직장인이 매년 다시 확인해야 하는 돈의 숫자를 공식 자료 기준으로 정리합니다.</description>
   <language>ko</language>
   <atom:link href="https://money-note-43k.pages.dev/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0900</lastBuildDate>
+  <item>
+    <title>12월 정기예금 금리 4% 특판, 기본금리 2.1%·4.2% 세후 이자 비교</title>
+    <link>https://money-note-43k.pages.dev/posts/december-deposit-rate-4percent-special-base-rate/</link>
+    <guid isPermaLink="true">https://money-note-43k.pages.dev/posts/december-deposit-rate-4percent-special-base-rate/</guid>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 +0900</pubDate>
+    <category>통장·카드</category>
+    <description>연말이면 어김없이 뜨는 &#x27;최고 연 4% 특판&#x27; 문구. 그런데 12월 정기예금 금리 4.2%를 걸어 둔 상품의 기본금리가 2.1%인 경우가 있습니다. 같은 1,000만원인데 세후 이자가 17만 7,660원 벌어집니다. 기본금리와 최고금리, 세금 15.4%, 예금자보호 1억원까지 가입 전에 따져야 할 숫자를 직접 계산해 봤습니다.</description>
+    <content:encoded><![CDATA[<p class="lead-para">월급날 카드값 빼고 나면 통장에 늘 비슷한 숫자가 남는다. 굳이 굴려야 하나 싶어 은행 앱을 열었더니 첫 화면에 「최고 연 4.2%」가 눈에 들어온다. 12월 정기예금 금리 4% 특판 기사도 여러 번 봤다. 그런데 상품 설명을 누르면 <strong>기본금리 2.1%</strong> 인 경우가 적지 않다. 4.2%와 2.1%는 같은 상품 안에 나란히 적혀 있고, 밑줄이 그어진 쪽은 뒤엣것이다.</p>
+<h2 id="12월-정기예금-금리-4-특판-지금-판매-중인-상품은">12월 정기예금 금리 4% 특판, 지금 판매 중인 상품은</h2>
+<p>한국은행이 <strong>11월 26일 기준금리를 3.00%에서 3.25%</strong> 로 올렸다. 연말 수신 경쟁까지 겹치면서 12월 중순 들어 1년 만기 정기예금 최고금리가 4%대인 상품이 다시 늘었다. 12월 18일 은행권 공시 기준이다.</p>
+<div class="table-wrap"><table><thead><tr><th>은행·상품</th><th>기본금리</th><th>최고금리</th><th>우대 조건·한도</th></tr></thead><tbody><tr><td>SC제일 e-그린세이브예금</td><td><strong>4.05%</strong></td><td>4.25%</td><td>온라인 전용, 첫 거래 +0.20%p</td></tr><tr><td>전북 JB 다이렉트예금통장</td><td>4.03%</td><td>4.03%</td><td>우대 없음</td></tr><tr><td>부산 더(The) 특판 정기예금</td><td><strong>2.10%</strong></td><td>4.20%</td><td>신규·중도해지 +1.40%p 등</td></tr><tr><td>우리 VIP 정기예금</td><td>4.00%</td><td>4.00%</td><td>6·13개월, 1억~3억원, 12/31까지</td></tr></tbody></table></div>
+<p>우리은행 「우리 VIP 정기예금」은 우대조건 없이 <strong>1억~3억원</strong>을 6개월이나 13개월 맡기면 연 4.00%다. 다만 1억원부터라 돈이 적으면 문턱이 높다. 신한은행도 최고 연 4.0% 슈퍼SOL 웰컴 정기예금을 5,000억원 한도로 판매 중이고, 앞선 차수는 한도가 차 조기 마감됐다. 저축은행 79곳의 1년 평균금리는 12월 16일 기준 <strong>연 3.97%</strong> 로 1년 전보다 1.05%p 뛰었다.</p>
+<figure class="post-figure">
+  <img src="https://money-note-43k.pages.dev/assets/images/deposit-base-rate-vs-max-rate-scale.webp" alt="크림색 배경 위에 종이로 오려 붙인 남색 저울의 한쪽에는 주황색 동전 더미, 다른 쪽에는 초록색 동전 더미가 놓이고 옆에 주황색 계산기와 영수증이 있는 편집 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>최고금리는 우대를 다 채웠을 때의 값이고, 만기까지 확정되는 건 기본금리다.</figcaption>
+</figure>
+<h2 id="최고금리-4-20-와-기본금리-2-10-1-000만원-세후-이자가-얼마나-벌어지나">최고금리 4.20%와 기본금리 2.10%, 1,000만원 세후 이자가 얼마나 벌어지나</h2>
+<p>예·적금 이자에는 소득세 14%와 지방소득세 1.4%를 합친 <strong>15.4%</strong> 가 원천징수된다. 세전 이자에 0.846을 곱하면 통장에 찍히는 금액이다. 1,000만원을 12개월 단리로 맡겼을 때 금리별 세후 이자를 계산했다.</p>
+<div class="table-wrap"><table><thead><tr><th>세전 금리</th><th>세전 이자</th><th>세금 15.4%</th><th>세후 이자</th></tr></thead><tbody><tr><td>4.20%</td><td>42만원</td><td>6만 4,680원</td><td><strong>35만 5,320원</strong></td></tr><tr><td>2.10%</td><td>21만원</td><td>3만 2,340원</td><td><strong>17만 7,660원</strong></td></tr></tbody></table></div>
+<p>같은 「최고 4.20%」 상품도 우대조건을 하나도 못 채우면 맨 아래 줄, 1년에 17만 7,660원이다. 다 채운 사람과의 차이는 1억원이면 <strong>177만 6,600원</strong>이다. 부산은행 더(The) 특판 정기예금은 기본 2.10%에 신규·중도해지 고객 1.40%p, 특판 0.60%p, 앱 알림 동의 0.10%p가 붙어 4.20%가 된다. 1.40%p짜리 조건 하나만 빠져도 2.80%로 내려앉는다. 신규 고객 요건에 걸리는지는 본인만 안다. 가입 전에 내 조건부터 확인하자.</p>
+<h2 id="31일짜리-13-75-적금-20만원-넣으면-이자가-얼마인가">31일짜리 13.75% 적금, 20만원 넣으면 이자가 얼마인가</h2>
+<p>기업은행이 12월 21일까지 선착순 1만 좌 한정으로 「IBK D-day 적금」 이벤트를 열었다. 기본금리 2.70%에 20일 출석체크 우대 9.55%p, 목표달성 1.00%p, 첫 거래 0.50%p를 더해 <strong>최고 연 13.75%(세전)</strong> 다. 그런데 계약기간이 <strong>31일</strong>, 월 납입 한도가 <strong>20만원</strong>이다.</p>
+<p>20만원을 31일 맡기면 세전 이자는 20만원 × 13.75% × 31/365 = <strong>2,336원</strong>, 세금을 떼면 1,976원이다. 연 4% 예금에 같은 31일 맡기면 680원이니 차이는 1,656원이다. 1년 만기 정기적금도 마찬가지다. 월 30만원씩 1년, 최고 연 7% 적금도 360만원 전액에 1년 이자가 붙지 않는다. 회차마다 남은 기간만 붙어 세전 <strong>13만 6,500원</strong>이다. 광고의 금리와 통장에 찍히는 금액이 다른 이유다.</p>
+<figure class="post-figure">
+  <img src="https://money-note-43k.pages.dev/assets/images/deposit-protection-100million-vault-shield.webp" alt="크림색 배경 위에 종이로 오려 붙인 남색 금고와 초록색 방패, 초록색 은행 건물과 주황색 동전 더미를 가로로 놓은 편집 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>예금자보호는 금융회사별로 원금과 이자를 합쳐 1인당 1억원까지다.</figcaption>
+</figure>
+<h2 id="12월-31일-전에-넣어야-세금이-나가나-예금자보호-1억원-체크">12월 31일 전에 넣어야 세금이 나가나 — 예금자보호 1억원 체크</h2>
+<p>예금 이자는 근로소득 연말정산과 따로 떼어 <strong>금융소득</strong>으로 과세된다. 이자·배당이 연 2,000만원을 넘으면 종합과세 대상이다. 1,000만원을 4%에 넣으면 이자가 40만원이라 해당 없다. 그러니 12월 31일은 세금 마감이 아니라 우리 VIP 정기예금(12/31까지), 신한 슈퍼SOL 웰컴(한도 소진 시 종료) 같은 특판 조건의 마감일이다. 1월로 넘기면 같은 조건은 없을 수 있다.</p>
+<p>또 하나. 예금자보호 한도는 2025년 9월 1일부터 금융회사별로 원금과 이자를 합쳐 <strong>1억원</strong>이다. 같은 은행의 여러 계좌는 합산된다. 1억원을 4.2%에 넣으면 만기에 1억 420만원이 되어 초과분 420만원은 보호 밖이다. 한곳에 몰아넣을 거라면 9,500만원 정도로 나누는 게 안전하다. 연금저축·IRP는 별도로 1억원이 더 붙는다.</p>
+<p>가입 전에 이것만은 적어 놓고 앱을 연다.</p>
+<ol><li><strong>기본금리</strong>를 먼저 적는다. 최고금리 옆에 작게 적힌 숫자다.</li><li>우대조건을 내가 만기까지 유지할 수 있는지 본다.</li><li>판매 한도·기간과 가입금액 구간을 확인한다.</li><li>원금과 이자를 합쳐 예금자보호 1억원 안에 들어오는지 계산한다.</li><li>만기일과 중도해지 이율을 본다. 중간에 깨면 약속한 이자가 아니라 훨씬 낮은 이율이 붙는다.</li></ol>
+<p>금리는 수시로 바뀐다. 2026년 12월 21일 기준 자료로 정리했으니 가입 직전 은행 앱과 금융상품한눈에에서 확인하시길. 특정 상품 권유 글은 아니다.</p>
+<ul><li>한국은행, 통화정책방향(2026.11.26.): <a href="https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=201150&amp;amp;menuNo=200690&amp;amp;nttId=11067084&amp;amp;oldMenuNo=200690&amp;amp;pageIndex=1&amp;amp;pageUnit=10&amp;amp;programType=newsData">bok.or.kr</a></li><li>예금보험공사, 예금자보호제도 FAQ: <a href="https://www.kdic.or.kr/sp/dpstrprot/ProtSystFaq/selectScrn.do">kdic.or.kr</a></li><li>금융감독원 금융상품한눈에: <a href="https://finlife.fss.or.kr">finlife.fss.or.kr</a></li><li>매일경제, 연말 은행권 수신 경쟁 후끈(2026.12.18.): <a href="https://www.mk.co.kr/news/business/12237943">mk.co.kr</a></li><li>뉴시스, 금리 4%로 뛰자 &quot;주식 하느니 예금할래&quot;(2026.12.17.): <a href="https://www.newsis.com/view/NISX20261216_0003912185">newsis.com</a></li><li>아주경제, 기업은행 최고 13.75% 적금 이벤트(2026.12.8.): <a href="https://www.ajunews.com/view/20261208135401557">ajunews.com</a></li></ul>]]></content:encoded>
+  </item>
   <item>
     <title>2027년 연말정산 달라지는 점, 월세 1,400만원·대중교통 40% 폐지·부양가족 300만원</title>
     <link>https://money-note-43k.pages.dev/posts/2027-yearend-tax-changes-rent-transit/</link>
