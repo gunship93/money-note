@@ -6,7 +6,48 @@
   <description>연말정산 세액공제부터 월세·청약 공제, 생활 절약, 통장·카드 관리, ETF 적립식 투자까지. 직장인이 매년 다시 확인해야 하는 돈의 숫자를 공식 자료 기준으로 정리합니다.</description>
   <language>ko</language>
   <atom:link href="https://money-note-43k.pages.dev/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0900</lastBuildDate>
+  <item>
+    <title>퇴직연금 DB형 DC형 차이 — 임금상승률·이직·임금피크제 기준 선택법과 전환 주의사항</title>
+    <link>https://money-note-43k.pages.dev/posts/retirement-pension-db-vs-dc-guide/</link>
+    <guid isPermaLink="true">https://money-note-43k.pages.dev/posts/retirement-pension-db-vs-dc-guide/</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
+    <category>ETF·재테크</category>
+    <description>퇴직연금 DB형과 DC형 차이는 임금상승률이 기대 운용수익률보다 높으면 DB형, 낮으면 DC형이다. 임금피크제를 앞뒀거나 이직이 잦으면 DC형 전환이 유리할 수 있지만 DC형에서 DB형으로 되돌리는 재전환은 안 된다. 계산 예시와 5월 전환 팁, 디폴트옵션까지 정리했다.</description>
+    <content:encoded><![CDATA[<p class="lead-para">퇴직연금 DB형과 DC형 차이는 <strong>임금상승률이 기대 운용수익률보다 높으면 DB형, 낮으면 DC형</strong>이다. 임금피크제를 앞뒀거나 이직이 잦다면 DC형 전환이 유리할 수 있지만, <strong>DC형에서 DB형으로 되돌리는 재전환은 안 된다</strong>. 전환 전에 따져야 할 숫자와 시점부터 정리했다.</p>
+<h2 id="임금상승률-vs-운용수익률-db형-dc형-차이-한-줄-기준">임금상승률 vs 운용수익률, DB형 DC형 차이 한 줄 기준</h2>
+<p>DB형은 회사가 적립금을 운용하고 퇴직급여는 계속근로기간 1년당 30일분 이상의 평균임금으로 정해진다. DC형은 회사가 매년 연간 임금총액의 12분의 1 이상을 넣어 주고, 근로자가 직접 굴린 손익을 그대로 가져간다.</p>
+<div class="table-wrap"><table><thead><tr><th>구분</th><th>DB형</th><th>DC형</th></tr></thead><tbody><tr><td>운용·손익</td><td>회사</td><td>근로자 본인</td></tr><tr><td>퇴직급여</td><td>1년당 30일분 이상 평균임금</td><td>회사 부담금 + 운용손익</td></tr><tr><td>추가납입</td><td>불가</td><td>가능</td></tr><tr><td>중도인출</td><td>불가</td><td>법정 사유만(주택 구입·전세보증금·6개월 이상 요양 등)</td></tr><tr><td>맞는 사람</td><td>호봉제·승진 기회·장기근속</td><td>연봉제·이직 잦음·임금피크제 앞둠</td></tr></tbody></table></div>
+<p>중도인출을 이유로 DC형으로 갈아타는 건 신중해야 한다. 요건을 못 채우면 돈도 못 빼고 DB형으로도 돌아가지 못한다.</p>
+<figure class="post-figure">
+  <img src="https://money-note-43k.pages.dev/assets/images/retirement-pension-wage-peak-chart-concept.webp" alt="크림색 배경 위에 왼쪽은 흰 깃발이 꽂힌 주황색 종이 계단, 가운데는 남색 모래시계, 오른쪽은 새싹이 위로 솟은 초록색 곡선 블록을 놓은 편집 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>임금 상승 곡선과 운용수익 곡선이 만나는 지점이 선택의 기준이다.</figcaption>
+</figure>
+<h2 id="숫자로-보는-db형-dc형-계산-예시">숫자로 보는 DB형 DC형 계산 예시</h2>
+<p>30세에 입사해 50세까지 20년 근무, 첫해 월급 300만 원에 임금상승률 5%·DC 수익률 3%를 넣으면 DB형은 1억 5,165만 원, DC형은 1억 2,708만 원으로 <strong>DB형이 2,457만 원</strong> 많다.</p>
+<p>반대로 2025년 우리나라 퇴직연금 투자 백서에서는 DC형 연간 수익률이 8.47%로 DB형(3.53%)보다 높았다. 내 임금이 매년 5%씩 오르는 게 아니라면 DC형에서 더 벌 여지가 크다는 뜻이다.</p>
+<h2 id="임금피크제-앞두면-db형이-더-깎인다">임금피크제 앞두면 DB형이 더 깎인다</h2>
+<p>30세 입사, 55세까지 25년, 월평균 500만 원이면 DB형 퇴직금은 1억 2,500만 원이다. 정년이 60세로 늘고 임금피크제로 월평균이 250만 원까지 내려가면 30년을 일하고도 7,500만 원으로 <strong>5,000만 원</strong> 줄어든다. DB형은 퇴직 직전 평균임금으로 계산하기 때문이다.</p>
+<blockquote><p class="lead-para"><strong>꼭 확인</strong> DC형으로 한 번 전환하면 DB형 재전환은 불가능합니다. 임금피크제 적용 직전, 중도인출보다는 임금 하락이 확실해 보일 때 전환을 검토하세요.</p></blockquote>
+<h2 id="전환-시점과-부담금-5월-전환이-유리한-이유">전환 시점과 부담금, 5월 전환이 유리한 이유</h2>
+<p>과거 기간을 소급해 전환하면 &#x27;최근 1년 임금총액의 12분의 1&#x27;과 &#x27;직전 3개월 평균임금의 30일분&#x27; 중 큰 금액이 부담금이 된다. 연봉제 직장인은 일수가 가장 적은 2~4월(89~90일)이 직전 3개월에 들어가도록 <strong>5월 중 전환</strong>이 유리할 수 있다. 승급·시간외수당으로 월급 변동이 큰 호봉제는 유불리가 달라진다.</p>
+<p>부담금 산정 임금에는 정기급여·상여금·시간외수당·연차휴가보상금이 들어가고, 경영성과급·실비변상 식비·복지포인트는 빠진다.</p>
+<figure class="post-figure">
+  <img src="https://money-note-43k.pages.dev/assets/images/retirement-pension-switching-checklist.webp" alt="크림색 배경 위에 펼친 흰색 종이 노트, 남색 모래시계, 초록색 종이 방패, 주황색 펜, 체크 표시가 있는 종이 체크리스트를 놓은 편집 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>전환 전 회사 규약과 숫자를 먼저 확인한다.</figcaption>
+</figure>
+<h2 id="dc형-전환-후-운용에서-놓치기-쉬운-것">DC형 전환 후 운용에서 놓치기 쉬운 것</h2>
+<p>DC형 위험자산은 적립금의 70%까지만 담을 수 있고 인버스·레버리지 ETF는 살 수 없다. 운용기간이 끝난 뒤 4주 동안 현금으로 있다가 통지를 받고도 2주 안에 지시하지 않으면 미리 정해 둔 <strong>디폴트옵션</strong>으로 자동 운용된다.</p>
+<p>같은 DC형 안에서 퇴직연금 사업자를 옮길 때는 상품을 팔지 않고 그대로 옮기는 실물이전도 된다. DC형에 본인 돈을 더 넣으면 연금저축·IRP와 합쳐 900만 원까지 세액공제 대상이다. 한도와 마감은 <a href="https://money-note-43k.pages.dev/posts/pension-savings-irp-900-dec31-deadline/">연금저축·IRP 900만 원 막차 마감일</a>에 정리했고, ISA 만기 자금을 옮기는 300만 원 추가 공제는 <a href="https://money-note-43k.pages.dev/posts/productive-finance-isa-vs-general-isa/">생산적금융 ISA와 일반 ISA 차이</a>를 참고.</p>
+<h2 id="전환-전-체크리스트">전환 전 체크리스트</h2>
+<ol><li>회사에 DC 제도가 있고 규약상 내가 고를 수 있는지 확인.</li><li>내 임금상승률과 DC 기대 운용수익률 비교.</li><li>임금피크제·정년·이직 계획 확인.</li><li>중도인출만 목적으로 전환하지 않는다.</li><li>전환 시점(연봉제는 5월)과 기존 적립금 처리 방식 확인.</li></ol>
+<h2 id="자주-묻는-질문">자주 묻는 질문</h2>
+<p><strong>Q. DC형으로 바꾸면 나중에 DB형으로 돌아갈 수 있나요?</strong> 아니다. DB형에서 DC형으로만 전환이 된다.</p>
+<p><strong>Q. 회사가 DC형으로 바꾸면 거부할 수 없나요?</strong> 회사가 제도를 바꾸려면 근로자대표 동의와 규약 신고를 거쳐야 한다. 내가 고를 수 있는지는 회사 퇴직연금 담당 부서에 확인한다.</p>
+<p><strong>Q. DC형인데 운용을 안 하고 있으면요?</strong> 운용기간 만료 후 4주, 통지 후 2주 안에 고르지 않으면 디폴트옵션으로 자동 운용된다.</p>
+<p>숫자는 2026년 11월 기준 안내를 바탕으로 정리했다. 개별 전환은 회사 담당 부서와 아래 자료를 대조해 확인하시길.</p>
+<ul><li>금융감독원 통합연금포털, 근로자 퇴직연금 안내: <a href="https://www.fss.or.kr/fss/main/contents.do?menuNo=201001">fss.or.kr</a></li><li>KDI 경제교육·정보센터, 금융꿀팁 135: <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=232292">eiec.kdi.re.kr</a></li><li>매일경제, 퇴직연금 임금피크제·이직 변수(2026.11.21.): <a href="https://www.mk.co.kr/news/economy/12215160">mk.co.kr</a></li><li>KB증권, DB형·DC형 전환 가이드(2026.11.30.): <a href="https://blog.kbsec.com/%ed%87%b4%ec%a7%81%ec%97%b0%ea%b8%88/db%ed%98%95-dc%ed%98%95-%ec%a0%84%ed%99%98-%ec%a0%88%ec%b0%a8-%ec%8b%a4%eb%ac%bc%ec%9d%b4%ec%a0%84/">blog.kbsec.com</a></li><li>서울경제, DB·DC형 선택법(2026.10.17.): <a href="https://www.sedaily.com/article/20102745">sedaily.com</a></li></ul>]]></content:encoded>
+  </item>
   <item>
     <title>상호금융 예탁금 세율 5%→9% 인상 — 12월 31일 막차 대상자·세후 이자 계산</title>
     <link>https://money-note-43k.pages.dev/posts/mutual-finance-deposit-tax-5-to-9-dec31/</link>
