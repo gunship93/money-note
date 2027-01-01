@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모두의카드(K-패스) 2027 환급 계산 — 정률제·정액제 차이와 새벽 4시 시차출퇴근 50% 조건 · 릭의 머니 노트</title>
+<meta name="description" content="2027년 1월 1일부터 모두의카드(옛 K-패스) 아침 시차시간이 04:00~07:00으로 넓어지고, 그 시간대에 처음 탄 통행은 정률 환급률이 일반 50%까지 오릅니다. 수도권 일반 국민 기준 정률제와 정액제 일반형의 손익분기점은 월 77,500원이고, 10만 원을 쓰면 일반형으로 3만 8,000원을 돌려받습니다. 카드 재발급 후 재등록과 월 15회 조건도 같이 챙겼습니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://money-note-43k.pages.dev/posts/moducard-kpass-2027-refund-calculation-guide/">
+<meta name="author" content="릭">
+<meta name="naver-site-verification" content="baf88317f998d4e3cc0c0453a7be86c4fb9a517b">
+<meta name="msvalidate.01" content="C66CCEF4C0903FFF11909BF6354974D1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="릭의 머니 노트">
+<meta property="og:title" content="모두의카드(K-패스) 2027 환급 계산 — 정률제·정액제 차이와 새벽 4시 시차출퇴근 50% 조건">
+<meta property="og:description" content="2027년 1월 1일부터 모두의카드(옛 K-패스) 아침 시차시간이 04:00~07:00으로 넓어지고, 그 시간대에 처음 탄 통행은 정률 환급률이 일반 50%까지 오릅니다. 수도권 일반 국민 기준 정률제와 정액제 일반형의 손익분기점은 월 77,500원이고, 10만 원을 쓰면 일반형으로 3만 8,000원을 돌려받습니다. 카드 재발급 후 재등록과 월 15회 조건도 같이 챙겼습니다.">
+<meta property="og:url" content="https://money-note-43k.pages.dev/posts/moducard-kpass-2027-refund-calculation-guide/">
+<meta property="og:image" content="https://money-note-43k.pages.dev/assets/images/moducard-2027-morning-commute-hero.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="크림색 배경 위에 종이로 오려 붙인 남색 시내버스와 주황색 전동차가 커브 길을 달리고, 정류장에서 커피 잔을 든 직장인과 떠오르는 주황색 해, 남색 빌딩과 초록색 언덕을 배치한 편집 일러스트">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="모두의카드(K-패스) 2027 환급 계산 — 정률제·정액제 차이와 새벽 4시 시차출퇴근 50% 조건">
+<meta name="twitter:description" content="2027년 1월 1일부터 모두의카드(옛 K-패스) 아침 시차시간이 04:00~07:00으로 넓어지고, 그 시간대에 처음 탄 통행은 정률 환급률이 일반 50%까지 오릅니다. 수도권 일반 국민 기준 정률제와 정액제 일반형의 손익분기점은 월 77,500원이고, 10만 원을 쓰면 일반형으로 3만 8,000원을 돌려받습니다. 카드 재발급 후 재등록과 월 15회 조건도 같이 챙겼습니다.">
+<meta name="twitter:image" content="https://money-note-43k.pages.dev/assets/images/moducard-2027-morning-commute-hero.webp">
+<meta property="article:published_time" content="2027-01-01T12:00:00+09:00">
+<meta property="article:modified_time" content="2027-01-01T12:00:00+09:00">
+<meta property="article:section" content="생활절약">
+<meta property="article:tag" content="모두의카드">
+<meta property="article:tag" content="K-패스 2027">
+<meta property="article:tag" content="모두의카드 환급 계산">
+<meta property="article:tag" content="시차출퇴근 인센티브 04시">
+<meta property="article:tag" content="청소년 교통비 환급 30%">
+<meta property="article:tag" content="정률제 정액제 차이">
+<meta property="article:tag" content="모두의카드 카드 재등록">
+<meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121814" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="릭의 머니 노트 RSS" href="/rss.xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://money-note-43k.pages.dev/#website","url":"https://money-note-43k.pages.dev/","name":"릭의 머니 노트","alternateName":"직장인의 연말정산·절약·통장 관리, 직접 계산해 본 기록","description":"연말정산 세액공제부터 월세·청약 공제, 생활 절약, 통장·카드 관리, ETF 적립식 투자까지. 직장인이 매년 다시 확인해야 하는 돈의 숫자를 공식 자료 기준으로 정리합니다.","inLanguage":"ko","publisher":{"@id":"https://money-note-43k.pages.dev/#person"}},{"@type":"Person","@id":"https://money-note-43k.pages.dev/#person","name":"릭","url":"https://money-note-43k.pages.dev/about.html","description":"직장인의 연말정산·절약·통장 관리, 직접 계산해 본 기록","sameAs":["https://github.com/gunship93"]},{"@type":"Article","@id":"https://money-note-43k.pages.dev/posts/moducard-kpass-2027-refund-calculation-guide/#article","headline":"모두의카드(K-패스) 2027 환급 계산 — 정률제·정액제 차이와 새벽 4시 시차출퇴근 50% 조건","description":"2027년 1월 1일부터 모두의카드(옛 K-패스) 아침 시차시간이 04:00~07:00으로 넓어지고, 그 시간대에 처음 탄 통행은 정률 환급률이 일반 50%까지 오릅니다. 수도권 일반 국민 기준 정률제와 정액제 일반형의 손익분기점은 월 77,500원이고, 10만 원을 쓰면 일반형으로 3만 8,000원을 돌려받습니다. 카드 재발급 후 재등록과 월 15회 조건도 같이 챙겼습니다.","datePublished":"2027-01-01T12:00:00+09:00","dateModified":"2027-01-01T12:00:00+09:00","inLanguage":"ko","url":"https://money-note-43k.pages.dev/posts/moducard-kpass-2027-refund-calculation-guide/","mainEntityOfPage":{"@type":"WebPage","@id":"https://money-note-43k.pages.dev/posts/moducard-kpass-2027-refund-calculation-guide/"},"author":{"@type":"Person","@id":"https://money-note-43k.pages.dev/#person","name":"릭","url":"https://money-note-43k.pages.dev/about.html","description":"직장인의 연말정산·절약·통장 관리, 직접 계산해 본 기록","sameAs":["https://github.com/gunship93"]},"publisher":{"@type":"Person","name":"릭","url":"https://money-note-43k.pages.dev/about.html","description":"직장인의 연말정산·절약·통장 관리, 직접 계산해 본 기록","sameAs":["https://github.com/gunship93"],"logo":{"@type":"ImageObject","url":"https://money-note-43k.pages.dev/assets/images/logo.png","width":512,"height":512}},"isPartOf":{"@type":"Blog","@id":"https://money-note-43k.pages.dev/#blog","name":"릭의 머니 노트","url":"https://money-note-43k.pages.dev/"},"articleSection":"생활절약","keywords":"모두의카드, K-패스 2027, 모두의카드 환급 계산, 시차출퇴근 인센티브 04시, 청소년 교통비 환급 30%, 정률제 정액제 차이, 모두의카드 카드 재등록","image":{"@type":"ImageObject","url":"https://money-note-43k.pages.dev/assets/images/moducard-2027-morning-commute-hero.webp","width":1600,"height":900}},{"@type":"BreadcrumbList","@id":"https://money-note-43k.pages.dev/posts/moducard-kpass-2027-refund-calculation-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://money-note-43k.pages.dev/"},{"@type":"ListItem","position":2,"name":"생활절약","item":"https://money-note-43k.pages.dev/category/save/"},{"@type":"ListItem","position":3,"name":"모두의카드(K-패스) 2027 환급 계산 — 정률제·정액제 차이와 새벽 4시 시차출퇴근 50% 조건","item":"https://money-note-43k.pages.dev/posts/moducard-kpass-2027-refund-calculation-guide/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">₩</span><span class="brand-text">릭의 머니 노트</span></a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/">글</a>
+      <a href="/about.html">소개</a>
+      <a href="/contact.html">문의</a>
+      <a href="/rss.xml" class="nav-rss">RSS</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap post">
+<nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/category/save/">생활절약</a><span class="crumb-sep" aria-hidden="true">›</span><span aria-current="page">모두의카드(K-패스) 2027 환급 계산 — 정률제·정액제 차이와 새벽 4시 시차출퇴근 50% 조건</span></nav><header class="post-head">
+<div class="meta-line"><time datetime="2027-01-01">2027년 01월 01일</time><a class="chip" href="/category/save/">생활절약</a><span class="dot" aria-hidden="true">·</span><span>5분 읽기</span></div>
+<h1 class="post-title">모두의카드(K-패스) 2027 환급 계산 — 정률제·정액제 차이와 새벽 4시 시차출퇴근 50% 조건</h1>
+<p class="post-lead">2027년 1월 1일부터 모두의카드(옛 K-패스) 아침 시차시간이 04:00~07:00으로 넓어지고, 그 시간대에 처음 탄 통행은 정률 환급률이 일반 50%까지 오릅니다. 수도권 일반 국민 기준 정률제와 정액제 일반형의 손익분기점은 월 77,500원이고, 10만 원을 쓰면 일반형으로 3만 8,000원을 돌려받습니다. 카드 재발급 후 재등록과 월 15회 조건도 같이 챙겼습니다.</p>
+</header>
+<figure class="post-hero"><img src="/assets/images/moducard-2027-morning-commute-hero.webp" alt="크림색 배경 위에 종이로 오려 붙인 남색 시내버스와 주황색 전동차가 커브 길을 달리고, 정류장에서 커피 잔을 든 직장인과 떠오르는 주황색 해, 남색 빌딩과 초록색 언덕을 배치한 편집 일러스트" width="1600" height="900" fetchpriority="high" decoding="async"></figure><div class="prose">
+<p class="lead-para">2027년 1월 1일부터 모두의카드(옛 K-패스) 아침 시차시간이 05:30~06:30에서 <strong>04:00~07:00</strong>으로 넓어진다. 그 시간대에 처음 탄 통행의 정률 환급률은 일반 20%에서 <strong>50%</strong>로 오르고, 만 13~18세 청소년은 오늘부터 30%를 받는다. 아침에 공지를 보고 내 월 교통비로 계산해 보니, 수도권 일반 국민 기준 정률제와 정액제 일반형은 월 <strong>77,500원</strong>에서 갈렸다.</p>
+<h2 id="2027년-새해부터-달라지는-네-가지">2027년 새해부터 달라지는 네 가지</h2>
+<ul><li><strong>시차시간</strong>: 아침 시간대가 04:00~07:00으로 넓어져 하루 6시간이 된다. 그 시간에 처음 탄 통행은 정률형 환급률이 30%포인트 오른다.</li><li><strong>청소년</strong>: 만 13~18세가 20%에서 30%로 오르고 시차시간에는 60%다. 정액형 기준금액도 청년(만 19~34세)과 같아져 수도권 일반형이 6.2만 원에서 5.5만 원으로 내려간다.</li><li><strong>우대지역</strong>: 1월부터 경기 동두천시와 경남 통영시가 우대지원지역에 들어간다.</li><li><strong>시외·고속버스</strong>: 7월부터 출발지와 도착지가 모두 비수도권인 노선만 환급된다. 2027년 예산은 8,720억 원이다.</li></ul>
+<div class="table-wrap"><table><thead><tr><th>구분</th><th>일반</th><th>청소년·청년·2자녀·어르신</th><th>3자녀 이상</th><th>저소득</th></tr></thead><tbody><tr><td>기본</td><td>20%</td><td>30%</td><td>50%</td><td>53.3%</td></tr><tr><td>시차시간</td><td>50%</td><td>60%</td><td>80%</td><td>83.3%</td></tr></tbody></table></div>
+<h2 id="정액제는-기준금액을-넘은-금액을-돌려준다">정액제는 기준금액을 넘은 금액을 돌려준다</h2>
+<p>무엇을 쓸지는 고르지 않는다. 시스템이 정률제·일반형·플러스형을 모두 계산해 가장 큰 금액을 다음 달에 준다. 일반형은 1회 3,000원 미만 통행만, 플러스형은 광역버스·GTX까지 합산한다. 기준금액은 지역마다 다르다.</p>
+<div class="table-wrap"><table><thead><tr><th>거주 지역</th><th>일반 국민</th><th>청소년·청년·2자녀·어르신</th><th>3자녀 이상·저소득</th></tr></thead><tbody><tr><td>수도권</td><td>6.2만 / 10만</td><td>5.5만 / 9만</td><td>4.5만 / 8만</td></tr><tr><td>일반 지방권</td><td>5.5만 / 9.5만</td><td>5만 / 8.5만</td><td>4만 / 7.5만</td></tr><tr><td>우대지원지역</td><td>5만 / 9만</td><td>4.5만 / 8만</td><td>3.5만 / 7만</td></tr><tr><td>특별지원지역</td><td>4.5만 / 8.5만</td><td>4만 / 7.5만</td><td>3만 / 6.5만</td></tr></tbody></table></div>
+<p>앞이 일반형, 뒤가 플러스형 기준금액이다.</p>
+<h2 id="월-5만-10만-15만-원이면-얼마-돌려받나">월 5만·10만·15만 원이면 얼마 돌려받나</h2>
+<p>수도권 일반 국민이 시내버스·지하철(3,000원 미만)만 타고 월 15회를 넘겼다고 하자.</p>
+<div class="table-wrap"><table><thead><tr><th>월 이용금액</th><th>정률제 20%</th><th>일반형(6.2만 초과)</th><th>플러스형(10만 초과)</th><th>실제 적용</th></tr></thead><tbody><tr><td>5만 원</td><td>1만 원</td><td>0원</td><td>0원</td><td>정률제 1만 원</td></tr><tr><td>10만 원</td><td>2만 원</td><td>3만 8,000원</td><td>0원</td><td>일반형 3만 8,000원</td></tr><tr><td>15만 원</td><td>3만 원</td><td>8만 8,000원</td><td>5만 원</td><td>일반형 8만 8,000원</td></tr></tbody></table></div>
+<figure class="post-figure">
+  <img src="/assets/images/moducard-2027-percent-vs-flat-comparison.webp" alt="크림색 배경 위에 남색 양팔 저울이 놓여 왼쪽 접시에는 주황색 원뿔 조각과 동전 더미, 오른쪽 접시에는 초록색 동전 기둥 여러 개가 남색 막대를 사이에 두고 높게 쌓여 있고 위쪽 점선 화살표가 오른쪽을 가리키는 편집 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>77,500원에서 정률제와 일반형이 만나고, 광역버스가 섞이면 플러스형이 앞선다.</figcaption>
+</figure>
+<p>정률제와 일반형이 같아지는 금액은 <code>0.2 × T = T − 6만 2,000원</code>을 풀면 <strong>77,500원</strong>이다. 15만 원 중 8만 원이 광역버스(3,000원 이상)라면 일반형은 8,000원, 플러스형은 5만 원이라 플러스형이 이긴다.</p>
+<h2 id="시차시간을-쓰면-손익분기점이-올라간다">시차시간을 쓰면 손익분기점이 올라간다</h2>
+<p>시차 인센티브는 정률형에만 붙는다. 수도권 일반 국민이 월 7만 원 중 3만 원을 시차시간에 탔다면 정률제는 3만 원 × 50% + 4만 원 × 20% = <strong>2만 3,000원</strong>이다. 일반형은 8,000원이라 정률제가 이긴다.</p>
+<p>모든 통행이 시차시간이면 정률제와 일반형의 분기점은 12만 4,000원으로 올라간다. 다만 교통비가 많으면 정액형이 커져 시차 혜택이 가려질 수 있다.</p>
+<blockquote><p class="lead-para"><strong>꼭 확인</strong> 시차시간은 그 시간대에 처음 승차한 통행에만 붙고 환승 시각은 보지 않는다. 아침 04:00~07:00, 09:00~10:00·16:00~17:00·19:00~20:00이다. 지정 시간에 탔다고 한 달 전체가 50%가 되진 않는다.</p></blockquote>
+<h2 id="재발급-월-15회에서-환급이-끊긴다">재발급·월 15회에서 환급이 끊긴다</h2>
+<blockquote><p class="lead-para"><strong>꼭 확인</strong> 카드를 분실·갱신·재발급받아 번호가 바뀌면 앱·누리집의 MY &gt; 내카드에서 새 번호로 변경 등록해야 한다. 등록 전에 탄 내역은 쌓이지 않아 환급을 놓친다. 월 15회 미만이면 가입 첫 달을 빼고 환급이 없다.</p></blockquote>
+<figure class="post-figure">
+  <img src="/assets/images/moducard-2027-card-reregister-checklist.webp" alt="크림색 배경 위에 손이 남색 카드를 초록색 화살표가 도는 휴대폰 안으로 넣고 있고, 옆에 주황색 체크 표시 네 개가 그어진 클립보드와 작은 카드가 놓인 편집 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>재발급으로 번호가 바뀌면 등록을 다시 해야 환급이 이어진다.</figcaption>
+</figure>
+<ul><li>KTX·SRT, 공항버스, 수도권 출발·도착 시외·고속버스는 제외다.</li><li>대중교통 40% 소득공제는 2027년 사용분부터 없다. <a href="https://money-note-43k.pages.dev/posts/2027-yearend-tax-changes-rent-transit/">2027년 연말정산 달라지는 점</a> 참고.</li><li>카드사 포인트는 <a href="https://money-note-43k.pages.dev/posts/december-card-point-expiry-cashout-mileage/">카드포인트 소멸·현금화</a> 참고.</li></ul>
+<h2 id="자주-묻는-질문">자주 묻는 질문</h2>
+<p><strong>Q. 카드를 새로 발급받아야 하나요?</strong> 아니다. 기존 K-패스·알뜰교통카드를 그대로 쓰고, 처음이면 카드 발급 뒤 회원가입·카드 등록을 하면 된다.</p>
+<p><strong>Q. 새벽 4시에 타면 그날 교통비를 다 50% 돌려받나요?</strong> 아니다. 그 시간대에 처음 탄 통행만 30%포인트 오른다. 나머지는 기본 환급률(일반 20%)이고 정액형이 더 크면 정액형이 적용된다.</p>
+<p><strong>Q. 7월부터 시외버스도 환급되나요?</strong> 출발지와 도착지가 모두 비수도권인 노선만 된다. 서울~부산 시외·고속버스와 KTX·SRT는 빠진다. 수도권에 살아도 부산~울산은 대상이다.</p>
+<p>숫자는 2026년 12월 31일 발표와 카드사 안내 기준이다. 실제 환급액은 카드사 정산으로 확인하시길.</p>
+<ul><li>국토교통부 보도자료(2026.12.31.): <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796150">korea.kr</a></li><li>연합뉴스(2026.12.31.): <a href="https://www.yna.co.kr/view/AKR20261230134900003">yna.co.kr</a></li><li>신한카드 모두의카드 이용가이드: <a href="https://www.shinhancard.com/pconts/html/card/micro/k_pass_micro.html">shinhancard.com</a></li><li>우리카드 모두의카드(K-패스) 안내: <a href="https://nm.wooricard.com/dcmw/yh1/bnf/bnf06/M1BNF106S08.do">wooricard.com</a></li></ul>
+</div>
+<ul class="tags" aria-label="태그"><li>#모두의카드</li><li>#K-패스 2027</li><li>#모두의카드 환급 계산</li><li>#시차출퇴근 인센티브 04시</li><li>#청소년 교통비 환급 30%</li><li>#정률제 정액제 차이</li><li>#모두의카드 카드 재등록</li></ul><nav class="postnav" aria-label="이웃 글"><a class="postnav-item" href="/posts/domestic-us-etf-vs-direct-us-tax-guide/"><span class="postnav-label">다음 글</span><span class="postnav-title">국내 상장 미국 S&amp;P500 ETF vs 미국 직투 세금 — 833만 원 손익분기점·종합과세 함정</span></a></nav></article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-title">릭의 머니 노트</p>
+      <p class="footer-desc">직장인의 연말정산·절약·통장 관리, 직접 계산해 본 기록</p>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="/about.html">소개</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/contact.html">문의</a>
+      <a href="/rss.xml">RSS</a>
+    </nav>
+    <div class="footer-meta">
+      <a href="mailto:gunship0903@gmail.com">gunship0903@gmail.com</a>
+      <p>© 2027 릭</p>
+      <p class="footer-note">글에 적은 제도와 숫자는 작성 시점의 공식 안내를 확인해 정리했습니다. 세법은 매년 바뀌니 신고 전에 국세청 안내를 다시 확인하세요.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
